@@ -1,7 +1,7 @@
 ![MasterHead](https://www.pramukhdigital.com/wp-content/uploads/2018/07/New-PNC-Animated-Banners.gif)
 <h1 align="center">Hi 👋, I'm Agrim Pradhan</h1>
 <h1 align="center">Working as a GEN AI Developer</h1>
-<h3 align="center">A passionat Python Programmer</h3>
+<h3 align="center">A passionate Python Programmer</h3>
 
 <!-- - 🔭 I’m currently working on  -->
 
